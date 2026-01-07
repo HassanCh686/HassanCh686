@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Hassan Shahid</h1>
 <h3 align="center">I am a CS student @ COMSATS University | Passionate about learning new things and developing new skills.</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hassanch686" alt="hassanch686" /></a> </p>
-
 - 🔭 I’m currently working on **Enhancing my skills in App development**
 
 - 🌱 I’m currently learning **Fluttter,react and Exploring AI**
